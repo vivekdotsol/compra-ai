@@ -1,0 +1,120 @@
+{
+  "rootNodes": ["artboard-1"],
+  "nodes": {
+    "artboard-1": {
+      "id": "artboard-1",
+      "type": "artboard",
+      "name": "Instagram Post",
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "x": 0,
+      "y": 0,
+      "children": ["bg-1", "product-1", "headline-1", "offer-1", "badge-1"],
+      "data": { "backgroundColor": "#1a1a2e" }
+    },
+    "bg-1": {
+      "id": "bg-1",
+      "type": "image",
+      "name": "Background.png",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "data": {
+        "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1080"
+      },
+      "style": { "visual": { "opacity": 0.6 } }
+    },
+    "product-1": {
+      "id": "product-1",
+      "type": "image",
+      "name": "Product.png",
+      "x": 270,
+      "y": 200,
+      "width": 540,
+      "height": 540,
+      "nx": 0.25,
+      "ny": 0.185,
+      "nw": 0.5,
+      "nh": 0.5,
+      "data": {
+        "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=540"
+      },
+      "style": { "visual": {} }
+    },
+    "headline-1": {
+      "id": "headline-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 108,
+      "y": 810,
+      "width": 864,
+      "height": 120,
+      "nx": 0.1,
+      "ny": 0.75,
+      "nw": 0.8,
+      "nh": 0.111,
+      "data": { "content": "Luxury Comfort, Surprisingly Attainable" },
+      "style": {
+        "visual": {
+          "fontSize": 52,
+          "fontWeight": "700",
+          "color": "#ffffff",
+          "textAlign": "center"
+        }
+      }
+    },
+    "offer-1": {
+      "id": "offer-1",
+      "type": "text",
+      "name": "Offer Text",
+      "x": 108,
+      "y": 60,
+      "width": 540,
+      "height": 60,
+      "nx": 0.1,
+      "ny": 0.055,
+      "nw": 0.5,
+      "nh": 0.055,
+      "data": { "content": "Limited time offer" },
+      "style": {
+        "visual": {
+          "fontSize": 28,
+          "fontWeight": "400",
+          "color": "#f0c040",
+          "textAlign": "left"
+        }
+      }
+    },
+    "badge-1": {
+      "id": "badge-1",
+      "type": "shape",
+      "name": "Discount Badge",
+      "x": 820,
+      "y": 60,
+      "width": 180,
+      "height": 180,
+      "nx": 0.759,
+      "ny": 0.055,
+      "nw": 0.166,
+      "nh": 0.166,
+      "data": { "content": "20% OFF", "shape": "circle" },
+      "style": {
+        "visual": {
+          "backgroundColor": "#e63946",
+          "color": "#ffffff",
+          "fontSize": 32,
+          "fontWeight": "700"
+        }
+      }
+    }
+  }
+}
